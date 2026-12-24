@@ -1,0 +1,145 @@
+{
+  "created": "2026-12-07T18:27:44",
+  "seed": 42,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.46.3",
+    "timm": "1.0.31",
+    "shap": "0.51.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "rasterio": "1.4.4",
+    "matplotlib": "3.11.2",
+    "huggingface_hub": "0.36.2",
+    "openpyxl": "3.1.5",
+    "pillow": "13.0.0"
+  },
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "hyperparameters": {
+    "HP": {
+      "segformer": {
+        "lr": 0.0002,
+        "wd": 0.01,
+        "batch": 8,
+        "pre_epochs": 40,
+        "cv_epochs": 40,
+        "amp": "fp16"
+      },
+      "mask2former": {
+        "lr": 0.0001,
+        "wd": 0.05,
+        "batch": 4,
+        "pre_epochs": 25,
+        "cv_epochs": 30,
+        "amp": "bf16"
+      },
+      "radiance": {
+        "lr": 0.0005,
+        "wd": 0.05,
+        "batch": 8,
+        "pre_epochs": 25,
+        "cv_epochs": 30,
+        "amp": "fp16"
+      },
+      "db_sen1floodnet": {
+        "lr": 0.0005,
+        "wd": 0.01,
+        "batch": 8,
+        "pre_epochs": 40,
+        "cv_epochs": 40,
+        "amp": "fp16"
+      },
+      "polarfusenet": {
+        "lr": 0.001,
+        "wd": 0.01,
+        "batch": 8,
+        "pre_epochs": 40,
+        "cv_epochs": 40,
+        "amp": "fp16"
+      }
+    },
+    "effective_batch": 16,
+    "finetune_lr_factor": 0.1,
+    "grad_clip": 1.0,
+    "threshold": 0.5
+  },
+  "code_sha256": {
+    "config.py": "71e921ef31fc356a1bab7029feba8ecfa57a73bf330ef7d8f65e741d9f2b0537",
+    "data.py": "b6f87b1fac2d38668d9825357fc20a5b0c6422928b4295ac93afaaa9b3ffbcc3",
+    "db_sen1floodnet_model.py": "6d3d18a1cb25ca3293340cc08e6336633c90e9c7b84df4153c24ab38766c8814",
+    "eval_common.py": "65e5736b0f09dc02b9b471727920f64aa156ccb09765fcd5c4d8daf11d892838",
+    "export_results.py": "76abd1a824ad57d0681f437d57ab8ea828e08285cac580d6415c41ccf69f9f31",
+    "inspect_radiance.py": "0a9ab8f38238edd0d33548311d67cab1a1ab4c70c2851c83fd0fc0d2a9f2dc46",
+    "models.py": "a9d8c78a2b300e0087b78ccf29397714b952d47191eb48962018a993ef498dab",
+    "plot_utils.py": "609970946ab9b0117eebf680884bab68cf73b69a6801333d113bcf3c2a7d6b5a",
+    "polarfusenet_model.py": "4438d67af4f9b7d23636738ebf2a0edac614ffa89f82d8ee1a9ba787299e9745",
+    "radiance.py": "8ac3e39284fba53f93e59f1f0782bbeda06609c18f430ab7b65a139e7a1f37bf",
+    "stage1_check.py": "ab3991bc96eb4accecd68fca7fe326b9d9e58856573b14c553ec7c52c1f29141",
+    "stage2_leakage_folds.py": "1a82e308b9c022a4fe66dd4a81a5fd43c80255efc2b9ad408c6d7d5c686b942a",
+    "stage3_check_models.py": "8d96983cdb1e4777c0bf9c0e0c63720c6bf35b43e3f0e2af9180153e095f96be",
+    "stage4_train.py": "dec8262db2e92d8d2fe26679a98277964276294b08afbcd6fa1ac7c665b4d1d3",
+    "stage5_evaluate.py": "7ecd7710e26b41c1b778e978eb590f51d860bc04811ccef2c120e82bd5bcd3c1",
+    "stage5_stats.py": "32b4d41cec8c810d8790f8b3f83c49220d08f4049d03d0a66097b27bb0adab11",
+    "stage6_graphs.py": "358e4d0626f0ed07653694843f942076e5b7eb939f20061dd713280b6356dab5",
+    "stage6_shap.py": "9a4a893d18ad0436da1ca330e08da28ec4cda28341f8d04c6f13887ea1a91349",
+    "train_utils.py": "a43f708dd07442f90ec2b2d038bb15657357084dfa934a2565380e7f9263be99"
+  },
+  "output_sha256": {
+    "splits.csv": "ff06a61e67a9cb4d7d3b54c648202a28f2b7cf516d0b3d337deb74ac576b8df5",
+    "normalization.json": "07c97997b86aa5c42ce9187906302d746508516747cb1881a63a158ea1cdc13c",
+    "manifest.csv": "f3016b77899629d3ead1bda41074a38cffff25c95fa34043b5e5eeb7021b5321",
+    "stage2_report.json": "c197ced7264e7b40c7359145fff96397627f79dea032090da17c5639412dcd53",
+    "stage3_report.json": "2fc7b20626ddd8e9f2df9d677a3e5a919d1be79098584fda7bc98505e4ce17c7",
+    "hand_overlap_pairs.csv": "a7d2cf5ac02d7013434e5bfdbdd06e43694f44ab56f976a0f152b3bfcad2c68e"
+  },
+  "radiance_external_pretraining": {
+    "repo": "stratus-labs/radiance-mae-base-v1",
+    "model.py": {
+      "path": "C:\\Users\\nabil\\.cache\\huggingface\\hub\\models--stratus-labs--radiance-mae-base-v1\\snapshots\\849cf0260653bd20921a1321a1bebdd444d77391\\model.py",
+      "sha256": "b2c67720b30dc5309d164917d110da53f261232473c684b3cec975657800a383"
+    },
+    "epoch_099.pt": {
+      "path": "C:\\Users\\nabil\\.cache\\huggingface\\hub\\models--stratus-labs--radiance-mae-base-v1\\snapshots\\849cf0260653bd20921a1321a1bebdd444d77391\\epoch_099.pt",
+      "sha256": "b976600c05d0b356776d77acb98d447133c3c5368d1a7414181e5b4c223b3e2c"
+    }
+  },
+  "checkpoint_sha256": {
+    "segformer/pretrain": "27819fe67ec4f408d7ef3b4358f51f36b8ac07acd82ffd6db1ff0893a4cc9049",
+    "segformer/fold0": "0184ebdf60b056483076967b6f5839bb104328e4ede1253b5d54a1d7a10b9a29",
+    "segformer/fold1": "6506b73cabc07143641271eb403c9f87a3c3b8b0730dc76918729f92378056aa",
+    "segformer/fold2": "77b42bb3ceaead078c0be61eeba2e68ceae1678b92a849610816cdc011a8bf04",
+    "segformer/fold3": "146ed6f3a1129e7526015f2f4e8630b113b223f2b8a1c58eab09c2b744d9429d",
+    "segformer/fold4": "e106cc22f4673ace1174371b667d66567223657c1f9784206b3391ce8f57df52",
+    "mask2former/pretrain": "196f8ca31434c47666a658dc51702d10722ac35e2fc2685f768474b4e791b034",
+    "mask2former/fold0": "fe83db0e1f1fb62152c1f0ed1b7885412fcbe84b9f294efd59ba082e8d9b235e",
+    "mask2former/fold1": "5091365dba62c559f443227f74fc815692cc51705c3ad62517c5bd39a911a19d",
+    "mask2former/fold2": "1e3004f3ac31822b636d0f191ff91ff31aa3c0185bae4391ec0d52884aa46594",
+    "mask2former/fold3": "3d2da0edd64e7e7c832dbfa6d33e5de7ecfdb185f25de5ce6c733d894a2cb97b",
+    "mask2former/fold4": "915d53bccfd656663d0b7bab39fb76d707ec0bd16c7cde9d49891fda77cbffcd",
+    "radiance/pretrain": "13f5e9713dd53da2e85447ef81a9bc810d584eee685f45866cb694aaceb6015d",
+    "radiance/fold0": "8d5ab0442adba2b14ccbe623dbbe4a83271dd085ecf8e5abebdcec1764de1dfa",
+    "radiance/fold1": "88a1313b72ba5ad16ef81ac7ef3f6d4889848152a52838819bcc47bb26766a83",
+    "radiance/fold2": "596ecfdc86ed2eef50750f903f10cb34bb2ff7d279151abceed0b9fbcb9088a8",
+    "radiance/fold3": "7282fb6e818c29693f0eec17892927cebe0a3b6c4b2802323edda0556fc4560f",
+    "radiance/fold4": "4e8e2baa81133ff1f84209b61f3be03f9ec7d74f93b0a71563ea8456a53547fd",
+    "db_sen1floodnet/pretrain": "b1875059a4471cd1d66948587b770708d53304a135688c9cd9a6677cfd8ec667",
+    "db_sen1floodnet/fold0": "197ff926bb164a085dc6fe616b32b5be397c0bc377a7e15f90add7ca1d24a656",
+    "db_sen1floodnet/fold1": "5652a0551f0048a2703ecb68f94d3d3579e757a4e001e722c5cc4288e8875fbd",
+    "db_sen1floodnet/fold2": "d64247cf6f3843b9d54bfd1a1448ea05c0be745d127f512abf606e1e6fe3509b",
+    "db_sen1floodnet/fold3": "def9b0ca4d4e029cdd4bdd083e9fc0dd8df8fde3152197df7bbbdadbfa42d2fb",
+    "db_sen1floodnet/fold4": "525b440d93f05ad9715a4273ec0a7f5d8230ffc9e6dd43c8c33954828d03077e",
+    "polarfusenet/pretrain": "f26ebf05011258bcf3f9c09bd7baed577445e1d260bb5b88cecf1e922fa256cc",
+    "polarfusenet/fold0": "12693a46619eb9c421929c35a2ce606b5b0a26d22dcd33f03ed1905d597b2455",
+    "polarfusenet/fold1": "fb7f088fb700af831b7b159fdc4d685b5174f38bf6ef064668313a22bbd9f211",
+    "polarfusenet/fold2": "5ab567ed2d7eb38536d2cf2b594f21c8db54eb61fac6c5be28cbe80544a9466c",
+    "polarfusenet/fold3": "3d57a07cfc073261ed369110f0816ee6308c4573531c62e429d2723b8df5fe14",
+    "polarfusenet/fold4": "957821600b54c126b096892b4f4b3c7d7465c76dbf0933d71c24d416f9a95985"
+  }
+}
